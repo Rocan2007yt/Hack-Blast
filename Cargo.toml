@@ -1,0 +1,17 @@
+[package]
+name = "hack-blast"
+version = "0.1.0"
+edition = "2021"
+description = "Hack Blast — puzzle estilo Block Blast en Rust (tablero 8x8, combos, modos Clásico, Reto diario y Contrarreloj)"
+license = "MIT"
+authors = ["RocanStudio <https://github.com/Rocan2007yt>"]
+repository = "https://github.com/Rocan2007yt/Hack-Blast"
+
+[dependencies]
+macroquad = "0.4"
+
+[package.metadata.android]
+package = "com.rocanstudio.hackblast"
+
+[profile.release]
+opt-level = 3
